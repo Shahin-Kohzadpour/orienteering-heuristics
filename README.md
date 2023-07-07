@@ -33,6 +33,27 @@ Here, `n` is the number of input points. Each method uses `O(n)` auxiliary space
 
 The first line contains the travel budget and path count. Use `1` for the path count. Each remaining row contains `x y score`. Separate fields with spaces or tabs, and use a decimal point for fractional values. Point IDs follow row order after the header.
 
+## Course benchmarks
+
+The 53 distinct instances supplied with the Shiraz University assignment are reproduced with permission. The files retain their original names and contents.
+
+| Instance family | Course distribution file | Instances |
+| --- | --- | ---: |
+| [Tsiligirides problem 1](benchmarks/tsiligirides-1) | `Tsiligirides 1.zip` | 18 |
+| [Tsiligirides problem 3](benchmarks/tsiligirides-3) | `Tsiligirides 3.zip` | 20 |
+| [Set 64-1](benchmarks/set-64-1) | `set_64_1.zip` | 14 |
+| [Set 66-1](benchmarks/set-66-1) | `set_66_1_050.txt` | 1 |
+
+The archived desktop build's `T1.txt` contains the same budget and points as [Tsiligirides problem 1, budget 5](benchmarks/tsiligirides-1/tsiligirides_problem_1_budget_05.txt).
+
+Install a .NET SDK that supports the target framework in the benchmark runner's project file. From the repository root, run all four methods with the following command.
+
+```text
+dotnet run --project src/Orienteering.Benchmarks --configuration Release -- benchmarks
+```
+
+The runner writes CSV to standard output with 212 result rows, one per method and instance. Each row includes the budget, score, distance and route as space-separated point IDs. The runner uses the same parser and solvers as the Windows app and runs without the desktop interface.
+
 ## Sample results
 
 The included [sample instance](examples/sample-route.txt) has nine points and a travel budget of 16.

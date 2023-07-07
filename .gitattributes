@@ -1,0 +1,2 @@
+# Retain the course inputs byte-for-byte, including their original CRLF line endings.
+benchmarks/**/*.txt -text whitespace=cr-at-eol
