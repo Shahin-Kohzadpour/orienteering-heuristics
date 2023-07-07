@@ -4,6 +4,8 @@ A C# Windows Forms application for comparing four greedy approaches to the singl
 
 Final project for **Design & Analysis of Algorithms**, Shiraz University, second semester of 2022–23.
 
+[Original assignment brief (PDF)](docs/assignment.pdf)
+
 ## Run locally
 
 On Windows, install a [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet) that supports the target framework in the desktop project file. From the repository root, run the following command.
